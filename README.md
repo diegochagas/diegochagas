@@ -1,6 +1,6 @@
 <h1 align="center">Hi there 👋, I'm Diego Chagas!</h1>
 
-<h3 align="center">A developer from Brazil</h3>
+<h3 align="center">A full-stack developer from Brazil</h3>
 
 ### 🤓 Check my work:
 
@@ -28,6 +28,18 @@ Databases:<br>
 
 DevOps/Tools:<br>
 <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white">
+
+AI & Automation:<br>
+<img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white">
+<img src="https://img.shields.io/badge/ComfyUI-1F2937?style=for-the-badge">
+<img src="https://img.shields.io/badge/MCP%20servers-4B5563?style=for-the-badge">
+
+### 🤖 Lately:
+
+Building AI-assisted tools that run on my own hardware: local LLM stacks, MCP servers and agent automations
+(<a href="https://github.com/diegochagas/local-ai-setup">local-ai-setup</a>,
+<a href="https://github.com/diegochagas/gimphoto">gimphoto</a>,
+<a href="https://github.com/diegochagas/claude-in-firefox">claude-in-firefox</a>).
 
 ### 📫 Connect with me:
 
