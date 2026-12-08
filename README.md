@@ -30,6 +30,7 @@ DevOps/Tools:<br>
 <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white">
 
 AI & Automation:<br>
+<img src="https://img.shields.io/badge/Claude%20Code-D97757?style=for-the-badge&logo=claude&logoColor=white">
 <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white">
 <img src="https://img.shields.io/badge/ComfyUI-1F2937?style=for-the-badge">
 <img src="https://img.shields.io/badge/MCP%20servers-4B5563?style=for-the-badge">
